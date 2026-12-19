@@ -84,7 +84,7 @@ class RobotContext {
   // ── Timing ─────────────────────────────────────────
   int last_command_ms_ = 0;
   float dt_ = 0.0f;
-  int last_time_ = 0;
+  uint32_t last_time_ = 0;
 
   // ── Feedback ───────────────────────────────────────
   uint32_t last_feedback_ms_ = 0;

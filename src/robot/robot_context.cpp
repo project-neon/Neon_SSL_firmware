@@ -185,8 +185,8 @@ void RobotContext::kicker_update() {
 // ══════════════════════════════════════════════════════════════════
 
 void RobotContext::update_timing() {
-  int now = millis();
-  dt_ = (now - last_time_) / 1000.0f;
+  uint32_t now = micros();
+  dt_ = (now - last_time_) / 1e6f;
   last_time_ = now;
 }
 
