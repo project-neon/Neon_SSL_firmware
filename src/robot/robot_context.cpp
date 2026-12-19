@@ -215,6 +215,8 @@ float RobotContext::motor_velocity(int motor_idx, float vx, float vy,
 }
 
 float RobotContext::ramp(float target, float prev, float dt) const {
+  if (dt <= 0.0f) return prev;
+
   float rate = abs(target - prev) / dt;
 
   if (rate > vel_step_) {
